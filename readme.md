@@ -197,6 +197,8 @@ The `one()` function retrieves the single expected address space without relying
 - Review execution plans before applying changes.
 - Use secured remote state for collaborative environments.
 
+![alt text](image.png)
+
 ### Standard Execution Workflow
 
 ```bash
